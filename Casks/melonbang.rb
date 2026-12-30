@@ -1,6 +1,6 @@
 cask "melonbang" do
-  version "0.4.3"
-  sha256 "57f4691e394d47aa3a2a97b2de8d7a0bb637b0215e8e82967c2e114e2c18d4ea"
+  version "0.4.4"
+  sha256 "51ea5bd55a597e687678b82341abae7ab816f401b0b59c07297791f5a03fb6e0"
 
   url "https://github.com/shirumesu/MelonBanG/releases/download/v#{version}/MelonBanG-#{version}-macos-arm64.dmg"
   name "MelonBanG"
